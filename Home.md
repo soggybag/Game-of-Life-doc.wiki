@@ -86,6 +86,7 @@ _finishing a playable build_
 * Create Xcode project
 * Prepare SpriteKit Scene
 * Create Creature class
+* Step button
 
 
 #### Week 3
@@ -94,6 +95,7 @@ _finishing a playable build_
 * Play button
 
 #### Week 4
+_Testing and improvements_
 * User test
 * Gather Results and propose changes
 
